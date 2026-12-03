@@ -1,6 +1,6 @@
 ---
 # defaults file for ansible-cassandra
-cassandra_ver: 5.0.4
+cassandra_ver: 5.0.9
 cassandra_mirror: http://downloads.apache.org/cassandra
 cassandra_install_parent_dir: /usr/local
 cassandra_download_timeout_seconds: 600
@@ -65,3 +65,13 @@ cassandra_checksums:
   '5.0.3': sha512:9b2fa89f729a89473934a18d4056d200859bed6e4f9d288b9fca9e8f4056c2d1ccb128948996368395ccd8bb4d5c94b9d8c79c7603de2dcb5b15976ac8c6da8f
   # http://downloads.apache.org/cassandra/5.0.4/apache-cassandra-5.0.4-bin.tar.gz.sha512
   '5.0.4': sha512:16de8bb78af94dabfd916825f492de7040a7311791bc1d630f14707d88f7132e51ae38dad7ebbaf13d2d154af0bdeefe318d680798b8e247ae4117cbc0e2f6df
+  # https://downloads.apache.org/cassandra/5.0.5/apache-cassandra-5.0.5-bin.tar.gz.sha512
+  '5.0.5': sha512:a1c1a98d32fb706e65da07308323d3082ba65db1b8713c48c595030c22d97aeab5678aa6e1ddf4e7e852060b44cd24eff7fa70b5250b5e9c39cc8cb96f4127f2
+  # https://downloads.apache.org/cassandra/5.0.6/apache-cassandra-5.0.6-bin.tar.gz.sha512
+  '5.0.6': sha512:cab82049269e91ecd13e525254427d9b6139d8982fd1ddb8256ac7ebebc2fae412721750d7b30b1ee4e86f81d1960a87a2220d4a4a34d11f05c5aca0be6cd649
+  # https://downloads.apache.org/cassandra/5.0.7/apache-cassandra-5.0.7-bin.tar.gz.sha512
+  '5.0.7': sha512:7a36805a87adacd1c897dabf81e5c7007334936ae200340504474e09eb0800c0a7ff5f8c7778fd19a96a93b1b3f5844aff5644e55cd33928b358fea53159c2c9
+  # https://downloads.apache.org/cassandra/5.0.8/apache-cassandra-5.0.8-bin.tar.gz.sha512
+  '5.0.8': sha512:06b7af18c8f41dc13dbfdae186d565a5f91e71ea413c3c5373aec8a4e5074c6dee5632a0e5e98c21665f08f7291d7ca384f61a323c02610c6bca51e074b5a0c4
+  # https://downloads.apache.org/cassandra/5.0.9/apache-cassandra-5.0.9-bin.tar.gz.sha512
+  '5.0.9': sha512:beaf3df6342ef1a0ccc83fa80214f250b32c35cfbb1af591b00e3fd539eef0915bc3b89f0e7ae73f6d50cbb03f6075c4e4cf32d3c46ff9c33f745542fcc925df
