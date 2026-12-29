@@ -1,0 +1,10 @@
+{
+  "exclude_os": [
+    {
+      "OS": "alpine",
+      "arch": [
+        "linux/arm64"
+      ]
+    }
+  ]
+}
