@@ -1,7 +1,9 @@
 ---
 # defaults file for ansible-cassandra
 cassandra_ver: 5.0.9
-cassandra_mirror: http://downloads.apache.org/cassandra
+# The CDN only carries current releases. For an older version, override this with
+# https://archive.apache.org/dist/cassandra or a mirror you trust.
+cassandra_mirror: https://dlcdn.apache.org/cassandra
 cassandra_install_parent_dir: /usr/local
 cassandra_download_timeout_seconds: 600
 cassandra_checksums:
